@@ -1,0 +1,58 @@
+# 名称：中文漫画直连候选规则 v1
+# 日期：2026-12-06
+# 格式：Loon 远程规则集；订阅策略设为 DIRECT
+# 说明：公开来源中的域名记录，并非中国大陆网络连通性测试结果。
+# 排除已有资料明确提示需要代理的拷贝漫画、漫画柜及其图床等。
+# 来源：https://github.com/journey3510/10Comic
+# 来源：https://github.com/dddinmx/MangaDock
+# 来源：https://github.com/achui1980/comic-reader
+# 来源：https://github.com/YHQY-Dev/venera-sources
+# 来源：https://github.com/handahao666-boop/venera_comic_source
+# 历史入口参考：https://bangumi.tv/group/topic/420855
+
+# 包子漫画及独立图片域名（包含历史入口）
+DOMAIN-SUFFIX,baozimh.com
+DOMAIN-SUFFIX,baozimh.org
+DOMAIN-SUFFIX,baozimhcn.com
+DOMAIN-SUFFIX,bzmanga.com
+DOMAIN-SUFFIX,bzmgcn.com
+DOMAIN-SUFFIX,bzcdn.net
+DOMAIN-SUFFIX,webmota.com
+DOMAIN-SUFFIX,godamh.com
+
+# 公开阅读器未标注必须代理的站点（未在用户网络实测）
+DOMAIN-SUFFIX,zaimanhua.com
+DOMAIN-SUFFIX,dongmanmanhua.cn
+DOMAIN-SUFFIX,haokantxt.com
+DOMAIN-SUFFIX,51manga.com
+
+# 其他中文漫画候选站点（部分为历史域名，直连可用性待实测）
+DOMAIN-SUFFIX,hipmh.com
+DOMAIN-SUFFIX,guazimanhua.com
+DOMAIN-SUFFIX,kalamanhua.com
+DOMAIN-SUFFIX,comemh.com
+DOMAIN-SUFFIX,rumanhua.com
+DOMAIN-SUFFIX,rumanhua.org
+DOMAIN-SUFFIX,1kkk.com
+DOMAIN-SUFFIX,dm5.com
+DOMAIN-SUFFIX,darpou.com
+DOMAIN-SUFFIX,qiximh2.com
+DOMAIN-SUFFIX,fengchemh.com
+DOMAIN-SUFFIX,36manga.com
+DOMAIN-SUFFIX,gufengmh9.com
+DOMAIN-SUFFIX,77mh.xyz
+DOMAIN-SUFFIX,gaonaojin.com
+DOMAIN-SUFFIX,mhxqiu4.com
+DOMAIN-SUFFIX,mhua5.com
+DOMAIN-SUFFIX,zuimh.com
+DOMAIN-SUFFIX,6mh1.com
+DOMAIN-SUFFIX,mhxin.com
+DOMAIN-SUFFIX,guoman.net
+DOMAIN-SUFFIX,zcymh.com
+DOMAIN-SUFFIX,kanman.com
+DOMAIN-SUFFIX,haoman8.com
+DOMAIN-SUFFIX,idmzj.com
+
+# 其他明确漫画子域名（避免匹配整个平台）
+DOMAIN-SUFFIX,manga.bazuo.link
+DOMAIN-SUFFIX,comic.acgn.cc
